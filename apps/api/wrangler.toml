@@ -1,0 +1,33 @@
+name = "zelro-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[observability]
+enabled = true
+head_sampling_rate = 1
+
+[observability.traces]
+enabled = true
+head_sampling_rate = 1
+
+[vars]
+ENVIRONMENT = "production"
+
+[[durable_objects.bindings]]
+name = "GROUP_ROOM"
+class_name = "GroupRoomDO"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["GroupRoomDO"]
+
+# Production R2 bucket for encrypted receipt scans (Phase 3)
+# [[r2_buckets]]
+# binding = "RECEIPTS_BUCKET"
+# bucket_name = "zelro-receipts"
+
+# Production Hyperdrive binding for low-latency global PostgreSQL pooling
+# [[hyperdrive]]
+# binding = "HYPERDRIVE"
+# id = "<your-hyperdrive-id>"

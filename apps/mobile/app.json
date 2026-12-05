@@ -1,0 +1,84 @@
+{
+  "expo": {
+    "name": "Zelro",
+    "slug": "zelro",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "zelro",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.zelro.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Zelro, haritada konumunu göstermek ve onayladığın arkadaşlarınla paylaşmak için konum izni kullanır.",
+        "NSFaceIDUsageDescription": "Zelro, finansal bakiyelerini korumak için Face ID ile kilit açar.",
+        "NSCameraUsageDescription": "Zelro, anı fotoğrafı çekmek, fiş taramak ve QR grup davet kodlarını okumak için kameranı kullanır.",
+        "NSPhotoLibraryUsageDescription": "Zelro, gruplara/mekanlara anı fotoğrafı yüklemek ve galerinden fiş seçmek için izin ister."
+      }
+    },
+    "android": {
+      "package": "com.zelro.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT"
+      ],
+      "intentFilters": [
+        {
+          "action": "SEND",
+          "category": ["DEFAULT"],
+          "data": [
+            {
+              "mimeType": "text/plain"
+            }
+          ]
+        },
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "category": ["BROWSABLE", "DEFAULT"],
+          "data": [
+            {
+              "scheme": "zelro"
+            }
+          ]
+        }
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-dev-client",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Zelro, harita odaklama ve gizlilik odaklı arkadaş radarı için konumunu kullanır."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Zelro, anı fotoğrafı çekmek, fiş taramak ve QR davet kodu okutmak için kamera erişimi ister."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Zelro, gruplara ve mekanlara anı fotoğrafı eklemek veya fiş fotoğrafı seçebilmen için fotoğraf izni ister."
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Zelro, cüzdan ve grup bakiyelerini korumak için Face ID kullanır."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

@@ -1,0 +1,181 @@
+@theme inline static {
+  --color-primary: var(--accent);
+  --color-on-primary: var(--accent-foreground);
+  --color-surface-elevated: var(--surface-secondary);
+  --color-border-strong: var(--border-secondary);
+  --color-border-secondary: var(--border-secondary);
+  --color-border-tertiary: var(--border-tertiary);
+  --color-separator-secondary: var(--separator-secondary);
+}
+
+@layer theme {
+  :root {
+    @variant light {
+      --background: #F4F6F9;
+      --foreground: #0B0E14;
+
+      --surface: #FFFFFF;
+      --surface-foreground: #0B0E14;
+
+      --surface-secondary: #ECEFF5;
+      --surface-secondary-foreground: #0B0E14;
+
+      --surface-tertiary: #E3E7F0;
+      --surface-tertiary-foreground: #0B0E14;
+
+      --overlay: #FFFFFF;
+      --overlay-foreground: #0B0E14;
+      --backdrop: rgba(11, 14, 20, 0.35);
+
+      --muted: #5F687A;
+
+      --default: #E8ECF3;
+      --default-foreground: #0B0E14;
+
+      --accent: #059669;
+      --accent-foreground: #FFFFFF;
+
+      --field-background: #F1F4F8;
+      --field-foreground: #0B0E14;
+      --field-placeholder: #7A8396;
+      --field-border: #D9DFE9;
+
+      --success: #059669;
+      --success-foreground: #FFFFFF;
+
+      --warning: #D97706;
+      --warning-foreground: #FFFFFF;
+
+      --danger: #E11D48;
+      --danger-foreground: #FFFFFF;
+
+      --segment: #FFFFFF;
+      --segment-foreground: #0B0E14;
+
+      --border: #E2E6EF;
+      --border-secondary: #CBD3E1;
+      --border-tertiary: #B8C3D6;
+      --separator: #D5DBE7;
+      --separator-secondary: #DCE2EE;
+      --focus: #059669;
+      --link: #0B0E14;
+
+      --color-default: #E8ECF3;
+      --color-default-hover: #DCE2EC;
+      --color-accent: #059669;
+      --color-accent-hover: #047857;
+      --color-success: #059669;
+      --color-success-hover: #047857;
+      --color-warning: #D97706;
+      --color-warning-hover: #B45309;
+      --color-danger: #E11D48;
+      --color-danger-hover: #BE123C;
+      --color-surface-hover: #F1F4F9;
+
+      --color-default-soft: #E8ECF3;
+      --color-default-soft-hover: #DCE2EC;
+      --color-accent-soft: #D1FAE5;
+      --color-accent-soft-foreground: #065F46;
+      --color-accent-soft-hover: #A7F3D0;
+      --color-success-soft: #D1FAE5;
+      --color-success-soft-foreground: #065F46;
+      --color-success-soft-hover: #A7F3D0;
+      --color-warning-soft: #FEF3C7;
+      --color-warning-soft-foreground: #92400E;
+      --color-warning-soft-hover: #FDE68A;
+      --color-danger-soft: #FFE4E6;
+      --color-danger-soft-foreground: #9F1239;
+      --color-danger-soft-hover: #FECDD3;
+
+      --color-surface-elevated: #ECEFF5;
+      --color-primary: #059669;
+      --color-on-primary: #FFFFFF;
+      --color-border-strong: #CBD3E1;
+    }
+
+    @variant dark {
+      /* True OLED Black + Obsidian Surface Hierarchy */
+      --background: #000000;
+      --foreground: #F8FAFC;
+
+      --surface: #0C0E14;
+      --surface-foreground: #F8FAFC;
+
+      --surface-secondary: #151924;
+      --surface-secondary-foreground: #F8FAFC;
+
+      --surface-tertiary: #1E2434;
+      --surface-tertiary-foreground: #F8FAFC;
+
+      --overlay: #12151E;
+      --overlay-foreground: #F8FAFC;
+      --backdrop: rgba(0, 0, 0, 0.72);
+
+      --muted: #8B93A7;
+
+      --default: #181C27;
+      --default-foreground: #F8FAFC;
+
+      --accent: #10B981;
+      --accent-foreground: #03150E;
+
+      --field-background: #12151E;
+      --field-foreground: #F8FAFC;
+      --field-placeholder: #64748B;
+      --field-border: #222736;
+
+      --success: #10B981;
+      --success-foreground: #03150E;
+
+      --warning: #F59E0B;
+      --warning-foreground: #1C1202;
+
+      --danger: #F43F5E;
+      --danger-foreground: #FFFFFF;
+
+      --segment: #1F2433;
+      --segment-foreground: #F8FAFC;
+
+      --border: #1C212E;
+      --border-secondary: #2A3245;
+      --border-tertiary: #364059;
+      --separator: #282F40;
+      --separator-secondary: #222838;
+      --focus: #10B981;
+      --link: #F8FAFC;
+
+      /* Explicit Hex Hover/Soft overrides for colorKit web safety */
+      --color-default: #181C27;
+      --color-default-hover: #222838;
+      --color-accent: #10B981;
+      --color-accent-hover: #059669;
+      --color-success: #10B981;
+      --color-success-hover: #059669;
+      --color-warning: #F59E0B;
+      --color-warning-hover: #D97706;
+      --color-danger: #F43F5E;
+      --color-danger-hover: #E11D48;
+      --color-surface-hover: #151822;
+
+      --color-default-soft: #181C27;
+      --color-default-soft-hover: #222838;
+      --color-accent-soft: #0A2D21;
+      --color-accent-soft-foreground: #34D399;
+      --color-accent-soft-hover: #0E3D2D;
+      --color-success-soft: #0A2D21;
+      --color-success-soft-foreground: #34D399;
+      --color-success-soft-hover: #0E3D2D;
+      --color-warning-soft: #2B1E08;
+      --color-warning-soft-foreground: #FBBF24;
+      --color-warning-soft-hover: #3B290C;
+      --color-danger-soft: #2E0F19;
+      --color-danger-soft-foreground: #FB7185;
+      --color-danger-soft-hover: #3E1422;
+
+      --color-surface-elevated: #151822;
+      --color-primary: #10B981;
+      --color-on-primary: #03150E;
+      --color-border-strong: #2C3346;
+    }
+  }
+}

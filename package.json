@@ -1,0 +1,27 @@
+{
+  "name": "zelro-monorepo",
+  "private": true,
+  "packageManager": "npm@11.19.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace=@zelro/api run dev",
+    "dev:mobile": "npm --workspace=@zelro/mobile run start",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "build": "turbo run build",
+    "db:generate": "npm --workspace=@zelro/db run generate",
+    "db:push": "npm --workspace=@zelro/db run push",
+    "db:studio": "npm --workspace=@zelro/db run studio"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.13",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
